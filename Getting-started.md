@@ -24,5 +24,5 @@ Decide the pages you want in your prototype and decide the URL that should be us
 Points 2-4 are covered in separate pages:
 
 * [Creating routes](Creating-routes)
-* [Making pages(Making-pages)
+* [Making pages](Making-pages)
 * [Writing CSS](Writing-css)
