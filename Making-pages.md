@@ -162,6 +162,12 @@ Because of this, partial tags should only be included either in the top-level te
 
 Rendering only takes place once the templates have been combined so partial tags in child templates cannot be parsed and so will break the render.
 
+All partials are kept in the [includes](../tree/master/views/includes/) folder.
+
 ## Inheriting the GOV.UK template
 
 Pages in the prototyping app are set up to use the [govuk_template](https://github.com/alphagov/govuk_template) as the base template in an inheritance chain. Have a look at the template files [layout.html](../blob/master/views/layout.html) and [index.html](../blob/master/views/index.html) to see an example.
+
+### Template blocks
+
+All the tags in the GOV.UK template are listed in the [template_partial_areas.html](../blob/master/views/examples/template_partial_areas.html) page. You can see how they fit into the rendered page by starting the app and going to [http://localhost:3000/examples/template-partial-areas](http://localhost:3000/examples/template-partial-areas).
