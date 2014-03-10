@@ -160,4 +160,4 @@ Rendering only takes place once the templates have been combined so partial tags
 
 ## Inheriting the GOV.UK template
 
-Pages in the prototyping app are set up to use the [govuk_template](https://github.com/alphagov/govuk_template) as the base template in an inheritance chain. Have a look at the template files `layout.html` and `index.html` in the `/views` folder to see an example.
+Pages in the prototyping app are set up to use the [govuk_template](https://github.com/alphagov/govuk_template) as the base template in an inheritance chain. Have a look at the template files [layout.html](../blob/master/views/layout.html) and [index.html](../blob/master/views/index.html) to see an example.
