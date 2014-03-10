@@ -10,6 +10,6 @@ SCSS was chosen because you can paste CSS into it without breaking it which is u
 
 You write your code in Sass and the prototyping app will compile it into the CSS used in your page. The app watches your files so this will happen automatically.
 
-There is already a CSS file included to use called [public/sass/application.scss](../blob/public/sass/application.scss) which compiles into [public/stylesheets/application.css](../blob/public/stylesheets/application.css). Note that Sass files have the `.scss` extension.
+There is already a CSS file included to use called [public/sass/application.scss](../blob/master/public/sass/application.scss) which compiles into [public/stylesheets/application.css](../blob/master/public/stylesheets/application.css). Note that Sass files have the `.scss` extension.
 
 Try starting the app and adding some styles to `application.scss`. If you open `application.css` you should now see the compiled version of those styles.
