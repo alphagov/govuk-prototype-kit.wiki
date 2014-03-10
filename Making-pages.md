@@ -1,3 +1,7 @@
+All HTML used in your prototype is stored as template files in the [/views](../tree/master/views) folder. Pages created outside of `/views` won't be recognised by the application.
+
+All template files should have the `.html` extension.
+
 ## Mustache
 
 All templates used in the prototyping application (app) should be written in the Mustache language. Its specification is listed on [this page](http://mustache.github.io/mustache.5.html).
