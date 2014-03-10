@@ -69,4 +69,4 @@ All HTML used in your prototype is stored in the [/views](https://github.com/tom
 
 Pages should have the `.html` extension and any non-HTML code in them should comply with the [Mustache](http://mustache.github.io/mustache.5.html) language specification.
 
-Creating pages is covered properly [its own page]().
+Creating pages is covered properly [its own page](Making-pages).
