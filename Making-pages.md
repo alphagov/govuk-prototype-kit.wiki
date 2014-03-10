@@ -6,13 +6,13 @@ When working with the prototyping app, your version of the 'hash' given in the s
 
 So for example:
 
-We have the following route (where the `response` parameter is `res`):
+We have the following route (where the `response` parameter is `res`) from [routes.js](../blob/master/routes.js):
 
     app.get('/examples/hello-world', function (req, res) {
       res.render('examples/hello_world', {'message' : 'Hello world'});
     });
 
-Our `examples/hello_world.html` file is:
+Our [examples/hello_world.html](../blob/master/views/examples/hello_world.html) file is:
 
     <html>
         <head><title>Hello world page</title></head>
@@ -46,7 +46,7 @@ That Gist explains it pretty well, you can have many levels of inheritance but t
 
 So for example, given the following:
 
-We have a base template of `examples/inheritance-base-level.html`:
+We have a base template of [examples/inheritance/base_level.html](../blob/master/views/examples/inheritance/base_level.html):
 
     <html>
         <head>
@@ -59,13 +59,13 @@ We have a base template of `examples/inheritance-base-level.html`:
         </body>
     </html>
     
-We also have another template to set the section called `examples/inheritance-section-level.html`:
+We also have another template to set the section called [examples/inheritance/section_level.html](../blob/master/views/examples/inheritance/section_level.html):
 
     {{<inheritance_base_level}}
     {{$section}}Guides{{/section}}
     {{/inheritance_base_level}}
     
-An example page is `examples/inheritance-page-level.html`:
+An example page is [examples/inheritance/page_level.html](../blob/master/views/examples/inheritance/page_level.html):
 
     {{<inheritance_page_level}}
     {{$pageTitle}}Inheritance test page{{/pageTitle}}
@@ -106,7 +106,7 @@ Partials are included using a tag like the inheritance one but with a right-arro
 
     {{>inheritance_logo}}
     
-Try using the `examples/inheritance_logo.html` file in your base template like so:
+Try using the [examples/inheritance/logo.html](../blob/master/views/examples/inheritance/logo.html) file in your base template like so:
 
     <html>
         <head>
@@ -120,7 +120,7 @@ Try using the `examples/inheritance_logo.html` file in your base template like s
         </body>
     </html>
     
-The `examples/inheritance_logo.html` should be:
+The [examples/inheritance/logo.html](../blob/master/views/examples/inheritance/logo.html) should be:
 
     <p>Prototyping application</p>
     
