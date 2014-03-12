@@ -39,3 +39,5 @@ This is the `render` method of the `res` parameter being run with the parameters
 Template files are found this way: `/views` + `template` parameter + `.html`. The `sample` template therefore points to the `/views/sample.html` file. 
 
 In the same way, the template `/examples/hello_world` would point to the `/examples/hello_world.html` file.
+
+[Read the Express documentation for routes](http://expressjs.com/3x/api.html#app.VERB)
