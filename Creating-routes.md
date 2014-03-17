@@ -1,10 +1,8 @@
-Routes link a URL pattern to the code that produces the page.
-
-Every URL on your prototype is made this way: **site name** + **route**. For example, with a route of `/sample` the URL is:
+To view a page you need to set up a route which will produce the URL as well as what to do when you go to it. For example, with a route of `/sample` the URL is:
 
     http://localhost:3000/sample
     
-All routes for the application are defined in the [routes.js](https://github.com/tombye/express_prototype/blob/master/routes.js) file. They follow this format:
+All routes for the application are kept in the [routes.js](https://github.com/tombye/express_prototype/blob/master/routes.js) file. They follow this format:
 
     verb(route, callback(request, response) {
         response.render(template, data);
@@ -27,7 +25,7 @@ So as an example, a request for the URL `http://localhost:3000/sample` has this 
         res.render('sample', { 'assetPath' : '/public/' });
     });
     
-We are declaring that for a `get` request for the `/sample` route we should run the code:
+We are saying that for a `get` request for the `/sample` route we should run the code:
 
     res.render('sample', { 'assetPath' : '/public/' });
     
@@ -36,7 +34,7 @@ This is the `render` method of the `res` parameter being run with the parameters
 1. the template called `sample`
 2. the `{ 'assetPath' : '/public/' }` data object.
 
-Template files are found this way: `/views` + `template` parameter + `.html`. The `sample` template therefore points to the `/views/sample.html` file. 
+Template files are found this way: `/views/` + `template` parameter + `.html`. The `sample` template therefore points to the `/views/sample.html` file. 
 
 In the same way, the template `/examples/hello_world` would point to the `/examples/hello_world.html` file.
 
