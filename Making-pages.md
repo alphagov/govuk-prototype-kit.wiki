@@ -1,4 +1,4 @@
-All HTML used in your prototype is stored as template files in the [/views](../tree/master/views) folder. Pages created outside of `/views` won't be recognised by the application.
+Save all HTML pages (called templates below) to the /views folder otherwise they won't be recognised by the application.
 
 All template files should have the `.html` extension.
 
@@ -6,15 +6,42 @@ All template files should have the `.html` extension.
 
 All templates used in the prototyping application (app) should be written in the Mustache language. Its specification is listed on [this page](http://mustache.github.io/mustache.5.html).
 
-When working with the prototyping app, your version of the 'hash' given in the specification is the data object passed in as a parameter to the `render` method of the `response` parameter. (This is the method used to produce a HTML page froma template and a data object.)
+### A quick example (from the specification):
 
-So for example:
+A typical Mustache template:
+
+    Hello {{name}}
+    You have just won {{value}} dollars!
+    {{#in_ca}}
+    Well, {{taxed_value}} dollars, after taxes.
+    {{/in_ca}}
+
+Given the following **hash**:
+
+    {
+      "name": "Chris",
+      "value": 10000,
+      "taxed_value": 10000 - (10000 * 0.4),
+      "in_ca": true
+    }
+
+Will produce the following:
+
+    Hello Chris
+    You have just won 10000 dollars!
+    Well, 6000.0 dollars, after taxes.
+
+### How to use Mustache in the app
+
+When working with the prototyping app, your version of the above is contained in a route like so:
 
 We have the following route (where the `response` parameter is `res`) from [routes.js](../blob/master/routes.js):
 
     app.get('/examples/hello-world', function (req, res) {
       res.render('examples/hello_world', {'message' : 'Hello world'});
     });
+
+In the above, the Mustache template is `examples/hello_world` and the **hash** is `{'message' : 'Hello world'}`.
 
 Our [examples/hello_world.html](../blob/master/views/examples/hello_world.html) file is:
 
