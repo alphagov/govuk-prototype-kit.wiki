@@ -31,7 +31,7 @@ Will produce the following:
     You have just won 10000 dollars!
     Well, 6000.0 dollars, after taxes.
 
-### How to use Mustache in the app
+### Using Mustache in the app
 
 When working with the prototyping app, your version of the above is contained in a route like so:
 
