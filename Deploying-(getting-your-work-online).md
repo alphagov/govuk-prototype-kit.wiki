@@ -6,7 +6,7 @@ Follow the guide here - DO NOT follow step 4 'Deploy an application', we have do
 
 https://devcenter.heroku.com/articles/quickstart
 
-2) Deploy
+2) Deploy for the first time
 
 In the folder of your prototype, run:
 
@@ -18,4 +18,12 @@ You can skip the '--region eu' part if you're not in Europe.
 
 `heroku apps:create my-prototype --region eu`
 
-Your prototype would then be available online at http://my-prototype.herokuapp.com
+Your prototype would then be available online at [http://my-prototype.herokuapp.com](#)
+
+3) Deploy changes
+
+If you make a change to your prototype, commit your changes as usual, then simply run:
+
+`git push heroku`
+
+to push your changes to Heroku
