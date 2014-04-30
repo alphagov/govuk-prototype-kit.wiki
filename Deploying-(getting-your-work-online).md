@@ -2,7 +2,7 @@ We recommend using [Heroku](http://wwww.heroku.com) to get your prototype online
 
 ### 1) If you're new to Heroku, get an account and install their toolbelt
 
-Follow the guide here - DO NOT follow step 4 'Deploy an application', we have done most of that work for you.
+Follow the guide here - **DO NOT** follow step 4 'Deploy an application', we have done most of that work for you.
 
 https://devcenter.heroku.com/articles/quickstart
 
@@ -22,7 +22,7 @@ Your prototype would then be available online at [http://my-prototype.herokuapp.
 
 ### 3) Deploy changes
 
-If you make a change to your prototype, commit your changes as usual, then simply run:
+If you make a change to your prototype, commit your changes as usual then run:
 
 `git push heroku`
 
