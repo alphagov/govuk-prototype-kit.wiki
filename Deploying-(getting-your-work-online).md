@@ -1,6 +1,6 @@
 We recommend using [Heroku](http://wwww.heroku.com) to get your prototype online. It's simple and fast to deploy new versions as you work.
 
-1) If you're new to Heroku, get an account and install their toolbelt,
+1) If you're new to Heroku, get an account and install their toolbelt
 
 Follow the guide here - DO NOT follow step 4 'Deploy an application', we have done most of that work for you.
 
