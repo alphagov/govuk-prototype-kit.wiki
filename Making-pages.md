@@ -2,6 +2,12 @@ Save all HTML pages (called templates below) to the /views folder otherwise they
 
 All template files should have the `.html` extension.
 
+Any template will be automatically served. For example if you add a template called 'help.html' and then go to localhost:3000/help in your browser, you will see that page.
+
+Folders also work, so you can make a folder inside 'views' called 'account', with a 'profile' template in it, and then view the page by going to localhost:3000/account/profile.
+
+For more complex prototypes, you will need to use Mustache.
+
 ## Mustache
 
 All templates used in the prototyping application (app) should be written in the Mustache language. Its specification is listed on [this page](http://mustache.github.io/mustache.5.html).
