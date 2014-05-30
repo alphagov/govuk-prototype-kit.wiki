@@ -10,7 +10,9 @@ While you don't need to know either to create a prototype it's worth noting any 
 
 When building a prototype you'll be doing the following:
 
-1. deciding the URLs for each page in your prototype
-2. [creating routes for each URL](./Creating-routes)
-3. [creating templates to render a HTML page for each route](./Making-pages)
-4. [writing CSS to style those pages](./Writing-CSS)
+1. [creating templates to render a HTML page](./Making-pages)
+2. [writing CSS to style those pages](./Writing-CSS)
+
+### Advanced
+
+3. [creating custom routes](./Creating-routes)
