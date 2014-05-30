@@ -1,4 +1,8 @@
-To view a page you need to set up a route which will produce the URL as well as what to do when you go to it. For example, with a route of `/sample` the URL is:
+You may want to make prototypes that are more complex than simple HTML files. For example, you may want to respond to input from a form, and show different pages based on answers given by the user.
+
+To do this you will need to create 'routes' - rules for the server to respond to certain URLs.
+
+For example, with a route of `/sample` the URL is:
 
     http://localhost:3000/sample
     
