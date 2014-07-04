@@ -108,19 +108,19 @@ We have a base template of [examples/inheritance/base_level.html](../blob/master
     
 We also have another template to set the section called [examples/inheritance/section_level.html](../blob/master/views/examples/inheritance/section_level.html):
 
-    {{<base_level}}
+    {{<examples/inheritance/base_level}}
     {{$section}}Guides{{/section}}
-    {{/base_level}}
+    {{/examples/inheritance/base_level}}
     
 An example page is [examples/inheritance/page_level.html](../blob/master/views/examples/inheritance/page_level.html):
 
-    {{<section_level}}
+    {{<examples/inheritance/section_level}}
     {{$pageTitle}}Inheritance test page{{/pageTitle}}
     {{$pageHeading}}Inheritance test page{{/pageHeading}}
     {{$content}}
       <p>{{message}}</p>
     {{/content}}
-    {{/section_level}}
+    {{/examples/inheritance/section_level}}
     
 We have the following route:
 
@@ -151,7 +151,7 @@ Partials are fragments of HTML you can include in your templates that let you ke
 
 Partials are included using a tag like the inheritance one but with a right-arrow:
 
-    {{>logo}}
+    {{>examples/inheritance/logo}}
     
 Try using the [examples/inheritance/logo.html](../blob/master/views/examples/inheritance/logo.html) file in your base template like so:
 
@@ -160,7 +160,7 @@ Try using the [examples/inheritance/logo.html](../blob/master/views/examples/inh
             <title>{{$pageTitle}}{{/pageTitle}}</title>
         </head>
         <body>
-            {{>logo}}
+            {{>examples/inheritance/logo}}
             <p>Section: {{$section}}{{/section}}</p>
             <h1>{{$pageHeading}}{{/pageHeading}}</h1>
             {{$content}}{{/content}}
@@ -192,7 +192,7 @@ It's important to note that this form of inheritance works by combining all the 
             <title>{{$pageTitle}}Inheritance test page{{/pageTitle}}</title>
         </head>
         <body>
-            {{>logo}}
+            {{>examples/inheritance/logo}}
             <p>Section: {{$section}}Guides{{/section}}</p>
             <h1>{{$pageHeading}}{{/pageHeading}}</h1>
             {{$content}}
