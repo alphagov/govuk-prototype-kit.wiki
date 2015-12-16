@@ -1,1 +1,0 @@
-Please check the [/docs](docs) folder for documentation.
