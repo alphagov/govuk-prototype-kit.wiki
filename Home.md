@@ -1,1 +1,1 @@
-Welcome to the govuk_prototype_kit wiki!
+Please check the [/docs](https://github.com/alphagov/govuk_prototype_kit/tree/master/docs) folder for documentation.
